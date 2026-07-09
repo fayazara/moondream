@@ -12,7 +12,12 @@ export const Route = createRootRoute({
         content: "width=device-width, initial-scale=1",
       },
       {
-        title: "TanStack Start + Cloudflare Workers",
+        title: "Moondream 3.1 - Workers AI Demo",
+      },
+      {
+        name: "description",
+        content:
+          "A stateless demo of Moondream 3.1 on Cloudflare Workers AI: query, caption, point, and detect objects in images.",
       },
     ],
     links: [
